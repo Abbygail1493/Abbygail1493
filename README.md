@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Abigail! 👋
 
-<!--
-**Abbygail1493/Abbygail1493** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Junior Software Developer
 
-Here are some ideas to get you started:
+I'm an IT graduate passionate about web development
+and continuously improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills & Technologies
+
+- HTML
+- CSS
+- PHP
+- JavaScript (Currently Learning)
+- Git & GitHub
+
+### 🚀 Projects
+
+**M'byelle Events Organizing Services**
+
+A responsive website for an events organizing business.
+
+- HTML
+- CSS
+- Responsive Web Design
+
+ https://abbygail1493.github.io/Mbyelle/
+
+
+ ### 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/Abbygail1493)
